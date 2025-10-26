@@ -1,0 +1,3 @@
+Congratulation = "DAKSH"
+print("Congratulation:", Congratulation)
+print("type of Congratulation is?", type(Congratulation))
